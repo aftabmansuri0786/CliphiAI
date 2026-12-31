@@ -137,7 +137,7 @@ fun CliphiApp() {
                     Text("Your generated clips and editing history will appear here after backend and storage are connected.", color = Color.LightGray)
                 }
                 item {
-                    Text("CLIPHI AI  •  BUILD 1.0.0", color = Color.Gray, fontSize = 10.sp, modifier = Modifier.align(Alignment.CenterHorizontally))
+                    Text("CLIPHI AI  •  BUILD 1.0.0", color = Color.Gray, fontSize = 10.sp, modifier = Modifier.fillMaxWidth().wrapContentWidth(Alignment.CenterHorizontally))
                 }
             }
         }
